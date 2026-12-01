@@ -59,8 +59,7 @@ services:
           path: ./frontend/deno.json
     ports:
       - "127.0.0.1:5173:5173"
-    volumes:      
-      - ./frontend:/app
+
 
   mock-backend:
     profiles: [dev]
@@ -107,7 +106,7 @@ services:
         interval: 10s
         retries: 5
         start_period: 30s
-        timeout: 10s 
+        timeout: 10s
 
 secrets:
   cloudflare_tunnel_key:
